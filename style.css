@@ -528,6 +528,34 @@ textarea {
   object-fit: cover;
 }
 
+.media-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 1.5rem;
+  text-align: center;
+  background:
+    radial-gradient(circle at 75% 25%, rgba(212, 148, 58, 0.24), transparent 55%),
+    linear-gradient(145deg, #24211E 0%, #16191D 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.media-placeholder-title {
+  font-weight: 700;
+  color: var(--color-accent);
+  font-size: 1rem;
+}
+
+.media-placeholder-sub {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  max-width: 36ch;
+}
+
 /* Notice & Policy Banners */
 .notice-banner {
   display: flex;
