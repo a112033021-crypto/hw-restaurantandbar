@@ -212,8 +212,7 @@ hw-restaurantandbar/
 ├── contact.html        # 訂位與聯絡
 ├── style.css           # 全站共用樣式（:root 變數 + Flexbox/Grid + RWD）
 ├── script.js           # 全站共用原生 JS（defer 載入）
-└── assets/
-    └── images/         # 佔位圖與日後實拍圖資源
+└── img/                # 佔位圖與日後實拍圖資源
 ```
 
 - **強制相對路徑規範**：
