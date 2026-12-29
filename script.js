@@ -236,7 +236,7 @@
 
     noticeBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const msg = btn.getAttribute('data-placeholder-notice') || '此連結待店家補齊實名網址';
+        const msg = btn.getAttribute('data-placeholder-notice') || '線上連結更新中，歡迎直接撥打 02-86654388 與我們聯繫';
         showToast(msg);
       });
     });
@@ -959,15 +959,9 @@
 
       const summaryCard = document.getElementById('inquiry-summary-card');
       const summaryPre = document.getElementById('inquiry-summary-text');
-      const mailtoBtn = document.getElementById('mailto-summary-btn');
       if (summaryCard && summaryPre) {
         summaryPre.textContent = summaryText;
         summaryCard.hidden = false;
-      }
-      if (mailtoBtn) {
-        const subject = encodeURIComponent(`2F 包場詢價｜${dateVal}｜${nameVal}`);
-        const body = encodeURIComponent(summaryText);
-        mailtoBtn.href = `mailto:placeholder@hw-bar.example?subject=${subject}&body=${body}`;
       }
 
       form.reset();
