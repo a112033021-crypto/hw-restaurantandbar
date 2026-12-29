@@ -367,6 +367,58 @@ textarea {
   box-shadow: 0 4px 14px rgba(212, 148, 58, 0.16);
 }
 
+.app-icon {
+  width: 20px;
+  height: 20px;
+  padding: 3px;
+  border-radius: 5px;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.app-icon--sm {
+  width: 18px;
+  height: 18px;
+  padding: 2.5px;
+  border-radius: 4px;
+}
+
+.app-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.app-icon--ig {
+  background: linear-gradient(45deg, #f58529 0%, #dd2a7b 52%, #8134af 82%, #515bd4 100%);
+  color: #ffffff;
+}
+
+.app-icon--fb {
+  background-color: #1877f2;
+  color: #ffffff;
+}
+
+.app-icon--inline {
+  background-color: #f25c2a;
+  color: #ffffff;
+}
+
+.app-icon--opentable {
+  background-color: #da3743;
+  color: #ffffff;
+}
+
+.inline-icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  vertical-align: middle;
+}
+
 .preorder-badge {
   display: inline-flex;
   align-items: center;
